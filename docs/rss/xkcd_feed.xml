@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Wed, 02 Nov 2022 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 24 Jun 2013 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[2693] Wirecutter Recommendation</title>
-      <link>https://xkcd.com/2693/</link>
+      <title>[1229] Screensaver</title>
+      <link>https://xkcd.com/1229/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/wirecutter_recommendation.png">
-              <img src="https://imgs.xkcd.com/comics/wirecutter_recommendation.png" alt="Their 'best philosophy of epistemology' picks are great, but you can tell they're struggling a little in the 'why you should trust us' section." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/screensaver.png">
+              <img src="https://imgs.xkcd.com/comics/screensaver.png" alt="I'm entering my 24th year of spending eight hours a day firing the Duck Hunt gun at the flying toasters. I'm sure I'll hit one soon." style="height: auto;" />
             </a>
-            <p>Their 'best philosophy of epistemology' picks are great, but you can tell they're struggling a little in the 'why you should trust us' section.</p>
-            <p><a href="https://explainxkcd.com/2693/">Explanation</a></p>
+            <p>I'm entering my 24th year of spending eight hours a day firing the Duck Hunt gun at the flying toasters. I'm sure I'll hit one soon.</p>
+            <p><a href="https://explainxkcd.com/1229/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/2693/</guid>
-      <pubDate>Wed, 02 Nov 2022 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/1229/</guid>
+      <pubDate>Mon, 24 Jun 2013 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
