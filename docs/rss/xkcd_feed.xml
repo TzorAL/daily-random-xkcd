@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Mon, 24 Jun 2013 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 24 Sep 2018 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[1229] Screensaver</title>
-      <link>https://xkcd.com/1229/</link>
+      <title>[2050] 6/6 Time</title>
+      <link>https://xkcd.com/2050/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/screensaver.png">
-              <img src="https://imgs.xkcd.com/comics/screensaver.png" alt="I'm entering my 24th year of spending eight hours a day firing the Duck Hunt gun at the flying toasters. I'm sure I'll hit one soon." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/6_6_time.png">
+              <img src="https://imgs.xkcd.com/comics/6_6_time.png" alt="You know how Einstein figured out that the speed of light was constant, and everything else had to change for consistency? My theory is like his, except not smart or good." style="height: auto;" />
             </a>
-            <p>I'm entering my 24th year of spending eight hours a day firing the Duck Hunt gun at the flying toasters. I'm sure I'll hit one soon.</p>
-            <p><a href="https://explainxkcd.com/1229/">Explanation</a></p>
+            <p>You know how Einstein figured out that the speed of light was constant, and everything else had to change for consistency? My theory is like his, except not smart or good.</p>
+            <p><a href="https://explainxkcd.com/2050/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/1229/</guid>
-      <pubDate>Mon, 24 Jun 2013 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/2050/</guid>
+      <pubDate>Mon, 24 Sep 2018 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
