@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Mon, 24 Sep 2018 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 15 Sep 2010 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[2050] 6/6 Time</title>
-      <link>https://xkcd.com/2050/</link>
+      <title>[793] Physicists</title>
+      <link>https://xkcd.com/793/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/6_6_time.png">
-              <img src="https://imgs.xkcd.com/comics/6_6_time.png" alt="You know how Einstein figured out that the speed of light was constant, and everything else had to change for consistency? My theory is like his, except not smart or good." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/physicists.png">
+              <img src="https://imgs.xkcd.com/comics/physicists.png" alt="If you need some help with the math, let me know, but that should be enough to get you started! Huh? No, I don't need to read your thesis, I can imagine roughly what it says." style="height: auto;" />
             </a>
-            <p>You know how Einstein figured out that the speed of light was constant, and everything else had to change for consistency? My theory is like his, except not smart or good.</p>
-            <p><a href="https://explainxkcd.com/2050/">Explanation</a></p>
+            <p>If you need some help with the math, let me know, but that should be enough to get you started! Huh? No, I don't need to read your thesis, I can imagine roughly what it says.</p>
+            <p><a href="https://explainxkcd.com/793/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/2050/</guid>
-      <pubDate>Mon, 24 Sep 2018 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/793/</guid>
+      <pubDate>Wed, 15 Sep 2010 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
