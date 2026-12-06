@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Wed, 15 Sep 2010 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 04 Sep 2013 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[793] Physicists</title>
-      <link>https://xkcd.com/793/</link>
+      <title>[1260] LD50</title>
+      <link>https://xkcd.com/1260/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/physicists.png">
-              <img src="https://imgs.xkcd.com/comics/physicists.png" alt="If you need some help with the math, let me know, but that should be enough to get you started! Huh? No, I don't need to read your thesis, I can imagine roughly what it says." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/ld50.png">
+              <img src="https://imgs.xkcd.com/comics/ld50.png" alt="The dose is much lower when administered orally. We're still trying to get the paper into the needles for subcutaneous injection." style="height: auto;" />
             </a>
-            <p>If you need some help with the math, let me know, but that should be enough to get you started! Huh? No, I don't need to read your thesis, I can imagine roughly what it says.</p>
-            <p><a href="https://explainxkcd.com/793/">Explanation</a></p>
+            <p>The dose is much lower when administered orally. We're still trying to get the paper into the needles for subcutaneous injection.</p>
+            <p><a href="https://explainxkcd.com/1260/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/793/</guid>
-      <pubDate>Wed, 15 Sep 2010 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/1260/</guid>
+      <pubDate>Wed, 04 Sep 2013 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
