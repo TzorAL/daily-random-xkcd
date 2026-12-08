@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Wed, 10 Jun 2020 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 27 Mar 2006 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[2318] Dynamic Entropy</title>
-      <link>https://xkcd.com/2318/</link>
+      <title>[81] Attention, shopper</title>
+      <link>https://xkcd.com/81/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/dynamic_entropy.png">
-              <img src="https://imgs.xkcd.com/comics/dynamic_entropy.png" alt="Despite years of effort by my physics professors to normalize it, deep down I remain convinced that 'dynamical' is not really a word." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/attention_shopper.jpg">
+              <img src="https://imgs.xkcd.com/comics/attention_shopper.jpg" alt="There's a red convertible outside my building with the license plate 'DADS MNY'." style="height: auto;" />
             </a>
-            <p>Despite years of effort by my physics professors to normalize it, deep down I remain convinced that 'dynamical' is not really a word.</p>
-            <p><a href="https://explainxkcd.com/2318/">Explanation</a></p>
+            <p>There's a red convertible outside my building with the license plate 'DADS MNY'.</p>
+            <p><a href="https://explainxkcd.com/81/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/2318/</guid>
-      <pubDate>Wed, 10 Jun 2020 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/81/</guid>
+      <pubDate>Mon, 27 Mar 2006 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
