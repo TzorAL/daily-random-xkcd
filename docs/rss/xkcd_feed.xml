@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Mon, 27 Mar 2006 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 26 Jun 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[81] Attention, shopper</title>
-      <link>https://xkcd.com/81/</link>
+      <title>[3264] 720 Ollie</title>
+      <link>https://xkcd.com/3264/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/attention_shopper.jpg">
-              <img src="https://imgs.xkcd.com/comics/attention_shopper.jpg" alt="There's a red convertible outside my building with the license plate 'DADS MNY'." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/720_ollie.png">
+              <img src="https://imgs.xkcd.com/comics/720_ollie.png" alt="This discovery was key to his demonstration of regular/goofy symmetry violation, which won him gold in the theory portion of the X Games." style="height: auto;" />
             </a>
-            <p>There's a red convertible outside my building with the license plate 'DADS MNY'.</p>
-            <p><a href="https://explainxkcd.com/81/">Explanation</a></p>
+            <p>This discovery was key to his demonstration of regular/goofy symmetry violation, which won him gold in the theory portion of the X Games.</p>
+            <p><a href="https://explainxkcd.com/3264/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/81/</guid>
-      <pubDate>Mon, 27 Mar 2006 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/3264/</guid>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
