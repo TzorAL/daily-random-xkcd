@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Wed, 13 Nov 2019 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 19 Jul 2010 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[2228] Machine Learning Captcha</title>
-      <link>https://xkcd.com/2228/</link>
+      <title>[768] 1996</title>
+      <link>https://xkcd.com/768/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/machine_learning_captcha.png">
-              <img src="https://imgs.xkcd.com/comics/machine_learning_captcha.png" alt="More likely: Click on all the pictures of people who appear disloyal to [name of company or government]" style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/1996.png">
+              <img src="https://imgs.xkcd.com/comics/1996.png" alt="College Board issues aside, I have fond memories of TI-BASIC, writing in it a 3D graphing engine and a stock market analyzer. With enough patience, I could make anything ... but friends. (Although with my chatterbot experiments, I certainly tried.)" style="height: auto;" />
             </a>
-            <p>More likely: Click on all the pictures of people who appear disloyal to [name of company or government]</p>
-            <p><a href="https://explainxkcd.com/2228/">Explanation</a></p>
+            <p>College Board issues aside, I have fond memories of TI-BASIC, writing in it a 3D graphing engine and a stock market analyzer. With enough patience, I could make anything ... but friends. (Although with my chatterbot experiments, I certainly tried.)</p>
+            <p><a href="https://explainxkcd.com/768/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/2228/</guid>
-      <pubDate>Wed, 13 Nov 2019 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/768/</guid>
+      <pubDate>Mon, 19 Jul 2010 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
