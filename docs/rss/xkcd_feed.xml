@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Mon, 12 Oct 2009 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 01 Jan 2006 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[648] Fall Foliage</title>
-      <link>https://xkcd.com/648/</link>
+      <title>[36] Scientists</title>
+      <link>https://xkcd.com/36/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/fall_foliage.png">
-              <img src="https://imgs.xkcd.com/comics/fall_foliage.png" alt="And I could replace you with older pictures of you, from back when you looked happy." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/scientists.jpg">
+              <img src="https://imgs.xkcd.com/comics/scientists.jpg" alt="A leading expert characterized the situation as 'retarded'" style="height: auto;" />
             </a>
-            <p>And I could replace you with older pictures of you, from back when you looked happy.</p>
-            <p><a href="https://explainxkcd.com/648/">Explanation</a></p>
+            <p>A leading expert characterized the situation as 'retarded'</p>
+            <p><a href="https://explainxkcd.com/36/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/648/</guid>
-      <pubDate>Mon, 12 Oct 2009 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/36/</guid>
+      <pubDate>Sun, 01 Jan 2006 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
