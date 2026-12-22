@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Wed, 17 Dec 2014 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 28 Aug 2015 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[1461] Payloads</title>
-      <link>https://xkcd.com/1461/</link>
+      <title>[1570] Engineer Syllogism</title>
+      <link>https://xkcd.com/1570/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/payloads.png">
-              <img src="https://imgs.xkcd.com/comics/payloads.png" alt="With a space elevator, a backyard full of solar panels could launch about 500 horses per year, and a large power plant could launch 10 horses per minute." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/engineer_syllogism.png">
+              <img src="https://imgs.xkcd.com/comics/engineer_syllogism.png" alt="The less common, even worse outcome: "3: [everyone in the financial system] WOW, where did all my money just go?"" style="height: auto;" />
             </a>
-            <p>With a space elevator, a backyard full of solar panels could launch about 500 horses per year, and a large power plant could launch 10 horses per minute.</p>
-            <p><a href="https://explainxkcd.com/1461/">Explanation</a></p>
+            <p>The less common, even worse outcome: "3: [everyone in the financial system] WOW, where did all my money just go?"</p>
+            <p><a href="https://explainxkcd.com/1570/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/1461/</guid>
-      <pubDate>Wed, 17 Dec 2014 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/1570/</guid>
+      <pubDate>Fri, 28 Aug 2015 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
