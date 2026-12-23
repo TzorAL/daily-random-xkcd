@@ -1,7 +1,22 @@
 # 🎲 Daily Random xkcd 🎲
 
 ## 📖 About
-This repository **automatically generates a daily random xkcd comic** and serves it as an **RSS feed**. Each day, a new comic is fetched, formatted, and made available for subscription. Users can configure RSS feed reader to send email notifications whenever a new comic is available in the feed. It also features a fun xkcd-themed 404 error page that showcases a random comic in a playful layout.
+**Get a random [xkcd](https://xkcd.com/) comic in your feed reader or inbox every day — no server, no app, no maintenance.**
+
+This repository **automatically generates a daily random xkcd comic** and serves it as an **RSS feed**, powered entirely by GitHub Actions and GitHub Pages. Each day, a new comic you haven't seen before is fetched, formatted, and published. Subscribe with any RSS reader, or point an RSS-to-email service at the feed to get the comic (with its alt text) delivered to your inbox. It also features a fun xkcd-themed 404 error page that showcases a random comic in a playful layout.
+
+<table>
+  <tr>
+    <td align="center"><b>Daily comic in your inbox / feed reader</b></td>
+    <td align="center"><b>Random-comic 404 page</b></td>
+  </tr>
+  <tr>
+    <td><img src="media/rss-feed-preview.png" alt="A daily random xkcd comic delivered through the RSS feed" width="520"></td>
+    <td><img src="media/404-page-preview.png" alt="xkcd-themed 404 page showing a random comic" width="380"></td>
+  </tr>
+</table>
+
+**Try it now:** [Subscribe to the RSS feed](https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml) · [See the 404 page](https://tzoral.github.io/daily-random-xkcd/docs/404/)
 
 ---
 
@@ -10,6 +25,7 @@ This repository **automatically generates a daily random xkcd comic** and serves
 - 📡 **Generates an RSS feed** that updates with new comic details.
 - 🔄 **Tracks seen comics** to avoid duplicates via `seen_comics.json`.
 - 🎨 **Custom xkcd 404 HTML page** showcasing a random comic in a unique format.
+- 🧩 **Zero infrastructure**: runs on GitHub Actions + GitHub Pages; fork it and you have your own feed in minutes.
 
 ---
 
@@ -60,7 +76,7 @@ If you'd like to run your own instance of this tool:
 ## 📂 Files
 
 - `generate_rss.py`: Python script to fetch a random xkcd comic, track seen comics, and generate the RSS feed.
-- `generate_html_404_style_xkcd.py`: Python script to generate the random xkcd-themed 404 page.
+- `generate_html_404.py`: Python script to generate the random xkcd-themed 404 page.
 - `seen_comics.json`: JSON file that tracks comics to prevent repeats.
 - `docs/rss/xkcd_feed.xml`: RSS feed with the latest comic details.
 - `docs/404/xkcd_404_style.html`: HTML file for the 404 page.
