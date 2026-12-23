@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Fri, 28 Aug 2015 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 17 Feb 2023 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[1570] Engineer Syllogism</title>
-      <link>https://xkcd.com/1570/</link>
+      <title>[2739] Data Quality</title>
+      <link>https://xkcd.com/2739/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/engineer_syllogism.png">
-              <img src="https://imgs.xkcd.com/comics/engineer_syllogism.png" alt="The less common, even worse outcome: "3: [everyone in the financial system] WOW, where did all my money just go?"" style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/data_quality.png">
+              <img src="https://imgs.xkcd.com/comics/data_quality.png" alt="[exclamation about how cute your cat is] -> [last 4 digits of your cat's chip ID] -> [your cat's full chip ID] -> [a drawing of your cat] -> [photo of your cat] -> [clone of your cat] -> [your actual cat] -> [my better cat]" style="height: auto;" />
             </a>
-            <p>The less common, even worse outcome: "3: [everyone in the financial system] WOW, where did all my money just go?"</p>
-            <p><a href="https://explainxkcd.com/1570/">Explanation</a></p>
+            <p>[exclamation about how cute your cat is] -> [last 4 digits of your cat's chip ID] -> [your cat's full chip ID] -> [a drawing of your cat] -> [photo of your cat] -> [clone of your cat] -> [your actual cat] -> [my better cat]</p>
+            <p><a href="https://explainxkcd.com/2739/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/1570/</guid>
-      <pubDate>Fri, 28 Aug 2015 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/2739/</guid>
+      <pubDate>Fri, 17 Feb 2023 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
