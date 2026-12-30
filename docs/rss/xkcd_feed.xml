@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Tue, 29 Aug 2006 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 19 Jan 2024 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[150] Grownups</title>
-      <link>https://xkcd.com/150/</link>
+      <title>[2883] Astronaut Guests</title>
+      <link>https://xkcd.com/2883/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/grownups.png">
-              <img src="https://imgs.xkcd.com/comics/grownups.png" alt="I've looked into this, and I can't figure out a way to do it cheaply.  And I guess it wouldn't be sanitary." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/astronaut_guests.png">
+              <img src="https://imgs.xkcd.com/comics/astronaut_guests.png" alt="They didn't bring us a gift, but considering the kinetic energy of a bottle of wine at orbital speed, that's probably for the best." style="height: auto;" />
             </a>
-            <p>I've looked into this, and I can't figure out a way to do it cheaply.  And I guess it wouldn't be sanitary.</p>
-            <p><a href="https://explainxkcd.com/150/">Explanation</a></p>
+            <p>They didn't bring us a gift, but considering the kinetic energy of a bottle of wine at orbital speed, that's probably for the best.</p>
+            <p><a href="https://explainxkcd.com/2883/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/150/</guid>
-      <pubDate>Tue, 29 Aug 2006 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/2883/</guid>
+      <pubDate>Fri, 19 Jan 2024 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
