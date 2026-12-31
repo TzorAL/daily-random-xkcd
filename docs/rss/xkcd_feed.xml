@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Fri, 19 Jan 2024 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 21 Sep 2022 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[2883] Astronaut Guests</title>
-      <link>https://xkcd.com/2883/</link>
+      <title>[2675] Pilot Priority List</title>
+      <link>https://xkcd.com/2675/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/astronaut_guests.png">
-              <img src="https://imgs.xkcd.com/comics/astronaut_guests.png" alt="They didn't bring us a gift, but considering the kinetic energy of a bottle of wine at orbital speed, that's probably for the best." style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/pilot_priority_list.png">
+              <img src="https://imgs.xkcd.com/comics/pilot_priority_list.png" alt="CELEBRATE: Serve passengers tiered cakes shaped like the airspace class diagram" style="height: auto;" />
             </a>
-            <p>They didn't bring us a gift, but considering the kinetic energy of a bottle of wine at orbital speed, that's probably for the best.</p>
-            <p><a href="https://explainxkcd.com/2883/">Explanation</a></p>
+            <p>CELEBRATE: Serve passengers tiered cakes shaped like the airspace class diagram</p>
+            <p><a href="https://explainxkcd.com/2675/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/2883/</guid>
-      <pubDate>Fri, 19 Jan 2024 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/2675/</guid>
+      <pubDate>Wed, 21 Sep 2022 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
