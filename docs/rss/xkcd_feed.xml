@@ -6,24 +6,24 @@
     <description>A feed of random xkcd comics.</description>
     <language>en-us</language>
     <copyright>xkcd.com</copyright>
-    <lastBuildDate>Wed, 21 Sep 2022 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 24 Jul 2015 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://tzoral.github.io/daily-random-xkcd/docs/rss/xkcd_feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[2675] Pilot Priority List</title>
-      <link>https://xkcd.com/2675/</link>
+      <title>[1555] Exoplanet Names 2</title>
+      <link>https://xkcd.com/1555/</link>
       <description>
         <![CDATA[
           <div>
-            <a href="https://imgs.xkcd.com/comics/pilot_priority_list.png">
-              <img src="https://imgs.xkcd.com/comics/pilot_priority_list.png" alt="CELEBRATE: Serve passengers tiered cakes shaped like the airspace class diagram" style="height: auto;" />
+            <a href="https://imgs.xkcd.com/comics/exoplanet_names_2.png">
+              <img src="https://imgs.xkcd.com/comics/exoplanet_names_2.png" alt="I'm going to drive this Netherlands joke so far into the ground they'll have to build levees around it to keep the sea out." style="height: auto;" />
             </a>
-            <p>CELEBRATE: Serve passengers tiered cakes shaped like the airspace class diagram</p>
-            <p><a href="https://explainxkcd.com/2675/">Explanation</a></p>
+            <p>I'm going to drive this Netherlands joke so far into the ground they'll have to build levees around it to keep the sea out.</p>
+            <p><a href="https://explainxkcd.com/1555/">Explanation</a></p>
           </div>
         ]]>
       </description>
-      <guid isPermaLink="true">https://xkcd.com/2675/</guid>
-      <pubDate>Wed, 21 Sep 2022 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://xkcd.com/1555/</guid>
+      <pubDate>Fri, 24 Jul 2015 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
